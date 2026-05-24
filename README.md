@@ -11,7 +11,7 @@ Currently studying Solution Architecture (Full Cycle) and Computer Science at Ce
 
 ---
 
-🗣️ **Languages**
+💻 **Languages**
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-plain.svg" width="20"/> PHP &nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="20"/> Go &nbsp;
@@ -38,4 +38,4 @@ Currently studying Solution Architecture (Full Cycle) and Computer Science at Ce
 
 ---
 
-[linkedin.com/in/henriqueamrl](https://linkedin.com/in/henriqueamrl)
+💼 [linkedin.com/in/henriqueamrl](https://linkedin.com/in/henriqueamrl)
